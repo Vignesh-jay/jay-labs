@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mr. JAY Labs</title>
+
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/x-icon" href="jay-labs-favicon.ico">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="glass-nav">
+
+    <div>
+        <h2>JΛY Labs</h2>
+        <small>Creative Experiments • v1.0</small>
+    </div>
+
+</div>
+
+<section class="hero">
+
+    <span class="hero-badge">
+        Experimental Platform
+    </span>
+
+    <h1>
+        Mr. JAY Labs
+    </h1>
+
+    <p>
+        Design tools, creative experiments
+        and developer utilities.
+    </p>
+
+</section>
+
+<section class="labs">
+
+    <div class="lab-card" id="gradient">
+
+        <span>LAB-001</span>
+        <h3>Gradient Lab</h3>
+
+        <div class="featured-badge">
+
+            ⭐ Featured Tool
+
+        </div>
+
+        <div class="lab-meta">
+
+            <span id="gradient-count">
+                0 Gradients Created
+            </span>
+
+        </div>
+
+        <div class="status">
+            Available
+        </div>
+
+        <div class="gradient-controls">
+
+            <input
+                type="color"
+                id="color1"
+                value="#4facfe">
+
+            <input
+                type="color"
+                id="color2"
+                value="#8b5cf6">
+
+            <select id="direction">
+
+                <option value="45deg">
+                    45°
+                </option>
+
+                <option value="90deg">
+                    90°
+                </option>
+
+                <option value="135deg">
+                    135°
+                </option>
+
+                <option value="180deg">
+                    180°
+                </option>
+
+            </select>
+
+        </div>
+        <div class="preset-container">
+
+            <button class="preset-btn"
+                data-c1="#4facfe"
+                data-c2="#00f2fe">
+                Ocean
+            </button>
+
+            <button class="preset-btn"
+                data-c1="#ff7e5f"
+                data-c2="#feb47b">
+                Sunset
+            </button>
+
+            <button class="preset-btn"
+                data-c1="#00c9ff"
+                data-c2="#92fe9d">
+                Aurora
+            </button>
+
+            <button class="preset-btn"
+                data-c1="#fc00ff"
+                data-c2="#00dbde">
+                Neon
+            </button>
+
+            <button class="preset-btn"
+                data-c1="#141e30"
+                data-c2="#243b55">
+                Midnight
+            </button>
+
+        </div>
+        <div id="gradient-preview"></div>
+
+        <textarea
+            id="gradient-css"
+            readonly>
+        </textarea>
+
+        <div class="tool-buttons">
+
+            <button id="random-gradient">
+                Random
+            </button>
+
+            <button id="save-gradient">
+                ♡ Save
+            </button>
+
+            <button id="copy-gradient">
+                Copy CSS
+            </button>
+
+            <div id="toast"></div>
+
+        </div>
+        <div class="favorites-section">
+
+            <h4>
+                Saved Gradients
+            </h4>
+
+            <div id="favorites-container">
+
+            </div>
+
+        </div>
+        <div class="history-section">
+
+            <h4>
+                Recent Gradients
+            </h4>
+
+            <div id="history-container">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="lab-card" id="glass">
+
+    <span>LAB-002</span>
+
+    <h3>Glass Generator</h3>
+
+    <div class="status">
+        Available
+    </div>
+
+    <div class="glass-controls">
+
+        <label>
+            Blur
+        </label>
+
+        <input
+            type="range"
+            id="glass-blur"
+            min="0"
+            max="50"
+            value="20">
+
+        <label>
+            Opacity
+        </label>
+
+        <input
+            type="range"
+            id="glass-opacity"
+            min="1"
+            max="30"
+            value="8">
+
+        <label>
+            Radius
+        </label>
+
+        <input
+            type="range"
+            id="glass-radius"
+            min="0"
+            max="50"
+            value="24">
+
+    </div>
+
+    <div id="glass-preview">
+
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+
+        <div class="glass-preview-card">
+            Glass Preview
+        </div>
+
+    </div>
+
+    <textarea
+        id="glass-css"
+        readonly>
+    </textarea>
+
+    <div class="tool-buttons">
+
+        <button id="copy-glass">
+            Copy CSS
+        </button>
+
+    </div>
+
+</div>
+
+    <div class="lab-card" id="password">
+
+        <span>LAB-003</span>
+
+            <h3>Password Forge</h3>
+
+            <div class="status">
+                Available
+            </div>
+
+            <div class="password-controls">
+
+                <label>
+                    Length:
+                    <span id="length-value">
+                        12
+                    </span>
+                </label>
+
+                <input
+                    type="range"
+                    id="password-length"
+                    min="6"
+                    max="32"
+                    value="12">
+
+                <div class="options">
+
+                    <label>
+                        <input
+                        type="checkbox"
+                        id="uppercase"
+                        checked>
+                        Uppercase
+                    </label>
+
+                    <label>
+                        <input
+                        type="checkbox"
+                        id="lowercase"
+                        checked>
+                        Lowercase
+                    </label>
+
+                    <label>
+                        <input
+                        type="checkbox"
+                        id="numbers"
+                        checked>
+                        Numbers
+                    </label>
+
+                    <label>
+                        <input
+                        type="checkbox"
+                        id="symbols"
+                        checked>
+                        Symbols
+                    </label>
+
+                </div>
+
+            </div>
+
+            <textarea
+            id="generated-password"
+            readonly>
+            </textarea>
+
+            <div id="strength-meter">
+
+                <div id="strength-fill">
+
+                </div>
+
+            </div>
+
+            <div class="tool-buttons">
+
+                <button id="generate-password">
+                    Generate
+                </button>
+
+                <button id="copy-password">
+                    Copy
+                </button>
+
+            </div>
+    </div>
+
+</section>
+
+<section class="mission">
+
+<h2>
+Why Labs?
+</h2>
+
+<p>
+
+Mr. JAY Labs is where ideas are
+tested, refined and transformed
+into real products.
+
+Every lab starts as an experiment.
+
+</p>
+
+</section>
+
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="orb orb-3"></div>
+
+<script src="js/app.js"></script>
+
+<div id="toast"></div>
+
+
+</body>
+
+</html>
+
